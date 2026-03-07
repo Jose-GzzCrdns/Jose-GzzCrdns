@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Jose 👋
 
-<!--
-**Jose-GzzCrdns/Jose-GzzCrdns** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Engineering student
+💻 Passionate about technology and software development
+🌱 Currently learning Git, GitHub and programming
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 About Me
+
+This repository is part of my learning journey in software development and version control using Git and GitHub.
+
+Here I store projects, exercises and experiments related to my engineering studies.
+
+---
+
+## 🛠️ Technologies
+
+* Git
+* GitHub
+* Python
+* HTML
+* CSS
+* JavaScript
+* ReactJS
+* Next.JS
+  
+---
+
+## 🎯 Purpose
+
+The purpose of this repository is to practice version control and improve my development workflow.
+
+---
+
+## 👨‍💻 Author
+
+Jose Luis Gonzalez Cardenas
+GitHub: https://github.com/Jose-GzzCrdns
+
+GitHub: https://github.com/Jose-GzzCrdns
