@@ -24,18 +24,6 @@ This repository is part of my learning journey where I practice Git, GitHub and 
 
 ---
 
-## 📊 GitHub Stats
-
-![Jose's GitHub stats](https://github-readme-stats.vercel.app/api?username=Jose-GzzCrdns\&show_icons=true\&theme=dark)
-
----
-
-## 💻 Most Used Languages
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Jose-GzzCrdns\&layout=compact\&theme=dark)
-
----
-
 ## 🎯 Purpose
 
 The purpose of this repository is to practice version control and improve my development workflow while learning new programming technologies.
@@ -46,7 +34,6 @@ The purpose of this repository is to practice version control and improve my dev
 
 Jose Luis Gonzalez Cardenas
 
-GitHub: https://github.com/Jose-GzzCrdns
 
 ---
 
