@@ -36,6 +36,5 @@ The purpose of this repository is to practice version control and improve my dev
 ## 👨‍💻 Author
 
 Jose Luis Gonzalez Cardenas
-GitHub: https://github.com/Jose-GzzCrdns
 
 GitHub: https://github.com/Jose-GzzCrdns
