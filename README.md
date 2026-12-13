@@ -34,35 +34,19 @@ University project catalog with filters, public author profiles, and moderated c
 
 ### Frontend
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,astro,vite&perline=9&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,astro,vite&perline=9&theme=light" />
-  <img alt="Frontend: React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS, Astro, Vite" src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,astro,vite&perline=9&theme=dark" />
-</picture>
+<img alt="Frontend: React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS, Astro, Vite" src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,astro,vite" />
 
 ### Backend & Data
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,py,fastapi,supabase,postgres,redis&perline=9&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,py,fastapi,supabase,postgres,redis&perline=9&theme=light" />
-  <img alt="Backend and data: Node.js, Python, FastAPI, Supabase, PostgreSQL, Redis" src="https://skillicons.dev/icons?i=nodejs,py,fastapi,supabase,postgres,redis&perline=9&theme=dark" />
-</picture>
+<img alt="Backend and data: Node.js, Python, FastAPI, Supabase, PostgreSQL, Redis" src="https://skillicons.dev/icons?i=nodejs,py,fastapi,supabase,postgres,redis" />
 
 ### DevOps & Cloud
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=githubactions,docker,vercel,sentry,cloudflare,vitest&perline=9&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=githubactions,docker,vercel,sentry,cloudflare,vitest&perline=9&theme=light" />
-  <img alt="DevOps and cloud: GitHub Actions, Docker, Vercel, Sentry, Cloudflare, Vitest" src="https://skillicons.dev/icons?i=githubactions,docker,vercel,sentry,cloudflare,vitest&perline=9&theme=dark" />
-</picture>
+<img alt="DevOps and cloud: GitHub Actions, Docker, Vercel, Sentry, Cloudflare, Vitest" src="https://skillicons.dev/icons?i=githubactions,docker,vercel,sentry,cloudflare,vitest" />
 
 ### Tools
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,vscode,figma,npm&perline=9&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,vscode,figma,npm&perline=9&theme=light" />
-  <img alt="Tools: Git, GitHub, VS Code, Figma, npm" src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm&perline=9&theme=dark" />
-</picture>
+<img alt="Tools: Git, GitHub, VS Code, Figma, npm" src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm" />
 
 ## Currently learning
 
