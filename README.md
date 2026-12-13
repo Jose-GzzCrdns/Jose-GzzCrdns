@@ -1,7 +1,7 @@
 # Jose Luis Gonzalez Cardenas
 
 **Full-stack / frontend developer with a DevOps focus**  
-DevOps · Frontend (React/Next.js) · Apodaca, Nuevo León, Mexico
+Apodaca, Nuevo León, Mexico · Open to DevOps internships
 
 ## About
 
@@ -54,8 +54,7 @@ IBM DevOps and Software Engineering Professional Certificate (Coursera, in progr
 
 ## Certifications
 
-- [Business Excel, Advanced](https://coursera.org/verify/NX051QKSP0QU) — Universidad Austral · Coursera, 2026
-- Cursor with Python: AI-assisted development — Open Academy, 2026
+- [EF SET English Certificate — C1 Advanced (67/100)](https://cert.efset.org/Vk7aky)
 
 ## Contact
 
@@ -63,5 +62,3 @@ IBM DevOps and Software Engineering Professional Certificate (Coursera, in progr
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jos%C3%A9-luis-gonz%C3%A1lez-c%C3%A1rdenas-97a529397)
 [![Email](https://img.shields.io/badge/Email-444444?style=for-the-badge&logo=gmail&logoColor=white)](mailto:josegzz0711@gmail.com)
 [![Resume](https://img.shields.io/badge/Resume-1f6feb?style=for-the-badge)](https://portafolio-jose-gzz-crdns.vercel.app/cv-jose-gonzalez-en.pdf)
-
-josegzz0711@gmail.com
