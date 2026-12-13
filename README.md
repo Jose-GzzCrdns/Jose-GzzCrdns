@@ -1,7 +1,7 @@
 # Jose Luis Gonzalez Cardenas
 
 **Full-stack / frontend developer with a DevOps focus**  
-DevOps · Frontend (React/Next.js) · Apodaca, Nuevo León, Mexico
+Apodaca, Nuevo León, Mexico · Open to DevOps internships
 
 ## About
 
@@ -34,35 +34,19 @@ University project catalog with filters, public author profiles, and moderated c
 
 ### Frontend
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,astro,vite&perline=9&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,astro,vite&perline=9&theme=light" />
-  <img alt="Frontend: React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS, Astro, Vite" src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,astro,vite&perline=9&theme=dark" />
-</picture>
+<img alt="Frontend: React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS, Astro, Vite" src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,astro,vite" />
 
 ### Backend & Data
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,py,fastapi,supabase,postgres,redis&perline=9&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,py,fastapi,supabase,postgres,redis&perline=9&theme=light" />
-  <img alt="Backend and data: Node.js, Python, FastAPI, Supabase, PostgreSQL, Redis" src="https://skillicons.dev/icons?i=nodejs,py,fastapi,supabase,postgres,redis&perline=9&theme=dark" />
-</picture>
+<img alt="Backend and data: Node.js, Python, FastAPI, Supabase, PostgreSQL, Redis" src="https://skillicons.dev/icons?i=nodejs,py,fastapi,supabase,postgres,redis" />
 
 ### DevOps & Cloud
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=githubactions,docker,vercel,sentry,cloudflare,vitest&perline=9&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=githubactions,docker,vercel,sentry,cloudflare,vitest&perline=9&theme=light" />
-  <img alt="DevOps and cloud: GitHub Actions, Docker, Vercel, Sentry, Cloudflare, Vitest" src="https://skillicons.dev/icons?i=githubactions,docker,vercel,sentry,cloudflare,vitest&perline=9&theme=dark" />
-</picture>
+<img alt="DevOps and cloud: GitHub Actions, Docker, Vercel, Sentry, Cloudflare, Vitest" src="https://skillicons.dev/icons?i=githubactions,docker,vercel,sentry,cloudflare,vitest" />
 
 ### Tools
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,vscode,figma,npm&perline=9&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,vscode,figma,npm&perline=9&theme=light" />
-  <img alt="Tools: Git, GitHub, VS Code, Figma, npm" src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm&perline=9&theme=dark" />
-</picture>
+<img alt="Tools: Git, GitHub, VS Code, Figma, npm" src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm" />
 
 ## Currently learning
 
@@ -70,8 +54,7 @@ IBM DevOps and Software Engineering Professional Certificate (Coursera, in progr
 
 ## Certifications
 
-- [Business Excel, Advanced](https://coursera.org/verify/NX051QKSP0QU) — Universidad Austral · Coursera, 2026
-- Cursor with Python: AI-assisted development — Open Academy, 2026
+- [EF SET English Certificate — C1 Advanced (69/100)](https://cert.efset.org/Vk7aky)
 
 ## Contact
 
@@ -79,5 +62,3 @@ IBM DevOps and Software Engineering Professional Certificate (Coursera, in progr
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jos%C3%A9-luis-gonz%C3%A1lez-c%C3%A1rdenas-97a529397)
 [![Email](https://img.shields.io/badge/Email-444444?style=for-the-badge&logo=gmail&logoColor=white)](mailto:josegzz0711@gmail.com)
 [![Resume](https://img.shields.io/badge/Resume-1f6feb?style=for-the-badge)](https://portafolio-jose-gzz-crdns.vercel.app/cv-jose-gonzalez-en.pdf)
-
-josegzz0711@gmail.com
