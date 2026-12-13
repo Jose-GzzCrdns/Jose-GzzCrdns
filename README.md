@@ -54,7 +54,7 @@ IBM DevOps and Software Engineering Professional Certificate (Coursera, in progr
 
 ## Certifications
 
-- [EF SET English Certificate — C1 Advanced (67/100)](https://cert.efset.org/Vk7aky)
+- [EF SET English Certificate — C1 Advanced (69/100)](https://cert.efset.org/Vk7aky)
 
 ## Contact
 
